@@ -28,6 +28,14 @@ We use the information you provide to respond to inquiries, schedule inspections
 
 We share your information only when necessary to deliver the service you've requested or when you've authorized us to do so. The most common example is coordinating directly with your insurance carrier or adjuster during a claim, which we only do with your permission. We may also share limited information with subcontractors or specialists if a job requires expertise outside our scope, such as asbestos testing or structural engineering. We do not sell, rent, or trade visitor information to data brokers or advertisers.
 
+## Text Messaging and Mobile Information
+
+RestoPros of Central Maryland sends text messages to people who give us their mobile number on our website forms or who ask us to contact them. We text you about your request: appointment scheduling and reminders, technician arrival times, job updates, and service follow-up after the job, such as a request to review our work.
+
+By providing your mobile number and opting in (for example, by checking the text consent box on our contact or estimate form, or by asking us on a call to text you), you agree to receive text messages from RestoPros of Central Maryland. Consent to receive texts is not a condition of any purchase. Message frequency varies. Msg and data rates may apply. Reply STOP to opt out, HELP for help, or call us at (240) 261-1639. Full texting terms are in our [Terms of Service](/terms/).
+
+Mobile phone numbers and text message opt-in data are never shared with or sold to third parties or affiliates for marketing purposes. Text messaging originator opt-in data and consent will not be shared with any third parties. RestoPros of Central Maryland collects your mobile number and your text opt-in consent (including when and how you gave it) only to send the messages you agreed to receive and to honor opt-out requests.
+
 ## Data Retention
 
 We retain project-related information, including job documentation and insurance correspondence, for as long as reasonably necessary to support warranty claims, billing records, and legal or insurance requirements. General inquiry information that doesn't result in a scheduled job is retained for a shorter period and removed when it's no longer needed.
