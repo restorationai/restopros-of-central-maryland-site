@@ -2,7 +2,7 @@
 archetype: "contact"
 title: "Contact RestoPros of Central Maryland | 24/7 Restoration in Rockville"
 h1: "Contact RestoPros of Central Maryland - Water Damage Restoration & Mold Remediation"
-meta_description: "Call (240) 261-1639 for 24/7 emergency restoration in Rockville and surrounding areas. Free estimates. Direct insurance billing."
+meta_description: "Call (240) 261-1639 for 24/7 emergency restoration in Rockville and surrounding areas."
 primary_keyword: "restopros of central maryland contact"
 secondary_keywords: ["restoration company contact", "24/7 restoration phone", "emergency restoration near me"]
 search_intent: "navigational_action"
@@ -27,4 +27,4 @@ If you're planning ahead, comparing options, or have a question about insurance 
 
 ## Where we work
 
-RestoPros of Central Maryland is a service-area business: crews come to you across Rockville and the surrounding Central Maryland area, including Gaithersburg, Germantown, Frederick, Columbia, and the inner suburbs closer to the DC line. If you're unsure whether your property falls inside the service area, call and ask. It takes thirty seconds and saves you the guesswork.
+RestoPros of Central Maryland is a service-area business: crews come to you across Rockville and the surrounding Central Maryland area, including Gaithersburg, Germantown, Columbia, Bethesda, and Silver Spring. If you're unsure whether your property falls inside the service area, call and ask. It takes thirty seconds and saves you the guesswork.
