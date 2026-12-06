@@ -20,6 +20,7 @@ import CaseStudies from "~/components/CaseStudies.astro";
 import ProudlyServing from "~/components/ui/ProudlyServing.astro";
 import ReviewsSection from "~/components/ui/ReviewsSection.astro";
 import { brand } from "~/lib/brand";
+import { googleNameOr } from "~/lib/siteName";
 import homepageServices from "~/data/homepage-services.json";
 import { workPairs } from "~/data/work";
 
@@ -76,7 +77,7 @@ const faqItems = homeFaq();
   {/* Awards (Santino 11-01): its own section, strongest first, each linked. */}
   <HomeAwards />
 
-  <AboutSection imageSrc="/images/team.webp" imageAlt={`two RestoPros techs posing in front of company truck, ${brand.displayName}`}>
+  <AboutSection imageSrc="/images/team.webp" imageAlt={`two RestoPros techs posing in front of company truck, ${googleNameOr(brand.displayName)}`}>
     <p>
       {/* Vertical copy — never hardcode a trade phrase here (industry-bleed
           audit 2026-07-31: this paragraph shipped All Pro's plumbing identity
