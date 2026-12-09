@@ -2,7 +2,7 @@
 archetype: "about"
 title: "About RestoPros of Central Maryland | Rockville Restoration Company"
 h1: "About RestoPros of Central Maryland"
-meta_description: "RestoPros of Central Maryland serves Rockville. Meet our IICRC-certified restoration team. Licensed, insured, locally owned."
+meta_description: "RestoPros of Central Maryland serves Rockville. Meet our IICRC-certified restoration team. Licensed and insured."
 primary_keyword: "restopros of central maryland rockville"
 secondary_keywords: ["local restoration company", "iicrc certified restoration", "licensed restoration contractor"]
 search_intent: "navigational_trust"
