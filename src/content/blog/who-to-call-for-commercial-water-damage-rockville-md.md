@@ -28,7 +28,7 @@ Maybe it's a sprinkler head that let go over the weekend at a Rockville Pike ret
 
 Call [RestoPros of Central Maryland at (240) 261-1639](tel:+12402611639) first, any hour of the day or night. The company answers calls 24/7, holds IICRC WRT (water) certification, and carries a 4.9-star Google rating across 36 reviews from the Rockville, Bethesda, and Silver Spring area.
 
-That one call starts the clock on documentation and mitigation at the same time, which is exactly what a commercial property insurer wants to see. A single point of contact also matters when you're managing a landlord, a tenant, and an insurance adjuster at once, you're not juggling three vendors to get one problem solved.
+That one call starts the clock on documentation and mitigation at the same time, which is exactly what a commercial property insurer wants to see. A single point of contact also matters when you're managing a landlord, a tenant, and an insurance adjuster at once, so you're not juggling three vendors to get one problem solved.
 
 ![Job site photo from RestoPros of Central Maryland](https://nyscciinkhlutvqkgyvq.supabase.co/storage/v1/object/public/branding/CO-1790266778598/job-photos/posted/gbp-AF1QipNrhLyUDIh6eyI4lyYtQDe-DL24JR0KuU1Fl5Y.jpg)
 
@@ -46,7 +46,7 @@ Once the source is stopped and the building is safe to enter, that's when a wate
 
 ## What happens when you call a commercial water damage crew?
 
-The first call is a short intake: your address, the type of space (retail, office, multi-tenant, warehouse), roughly how much of the building is affected, and whether the water source has been stopped. Have your property manager's or landlord's contact info and your insurance carrier's name ready if you have them, it speeds up the paperwork later.
+The first call is a short intake: your address, the type of space (retail, office, multi-tenant, warehouse), roughly how much of the building is affected, and whether the water source has been stopped. Have your property manager's or landlord's contact info and your insurance carrier's name ready if you have them; it speeds up the paperwork later.
 
 On arrival, the crew maps moisture with meters and thermal imaging to find out how far water has traveled under floors, inside walls, and above drop ceilings, not just where it's visible. That map becomes the scope of work and the insurance documentation. Extraction and containment typically start the same visit, with air movers and dehumidifiers placed and monitored daily until materials read dry.
 
@@ -62,7 +62,7 @@ Photograph and video everything before anything is moved or dried, including cei
 
 Keep the source of the water in your notes (a specific pipe, a roof penetration, a tenant's unit above yours), the date and time you discovered it, and who you called and when. A written scope of work and daily drying logs from the restoration crew become part of that file. The [Insurance Information Institute's guide to settling claims after a disaster](https://www.iii.org/article/settling-insurance-claims-after-a-disaster) is a useful plain-English reference for what adjusters typically expect, though your specific commercial policy language controls what's actually covered.
 
-If you manage or own property in Rockville, Bethesda, Silver Spring, or elsewhere across Montgomery County, the same first-call logic applies whether the loss is in a home or a storefront, our [guide to who to call for residential water damage in Rockville](/blog/who-to-call-for-water-damage-rockville-md/) walks through the homeowner side if that's relevant to a mixed-use property you manage. For a commercial loss specifically, [request a commercial water damage assessment](/services/water-damage-restoration/) and get a written scope before drying work begins.
+If you manage or own property in Rockville, Bethesda, Silver Spring, or elsewhere across Montgomery County, the same first-call logic applies whether the loss is in a home or a storefront. Our [guide to who to call for residential water damage in Rockville](/blog/who-to-call-for-water-damage-rockville-md/) walks through the homeowner side if that's relevant to a mixed-use property you manage. For a commercial loss specifically, [request a commercial water damage assessment](/services/water-damage-restoration/) and get a written scope before drying work begins.
 
 ---
 
