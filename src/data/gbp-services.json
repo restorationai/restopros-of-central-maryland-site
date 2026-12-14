@@ -1,7 +1,6 @@
 {
   "basement-flooding-cleanup": [
-    "Basement Flood Cleanup",
-    "Flooded Basement Cleanup"
+    "Basement Flood Cleanup"
   ],
   "emergency-water-removal": [
     "Carpet Water Extraction",
@@ -9,10 +8,7 @@
     "Water Extraction"
   ],
   "flood-damage-restoration": [
-    "24/7 Flood Restoration",
-    "Commercial Flood Cleanup",
-    "Flood Damage Repair",
-    "Flood Water Removal"
+    "Commercial Flood Cleanup"
   ],
   "large-loss-response": [
     "Large Loss Restoration"
@@ -46,5 +42,8 @@
     "Structural Drying",
     "Water Mitigation",
     "Wet Carpet Drying"
+  ],
+  "mold-remediation": [
+    "Black Mold Removal"
   ]
 }
