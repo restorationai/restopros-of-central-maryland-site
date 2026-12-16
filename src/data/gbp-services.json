@@ -1,6 +1,7 @@
 {
   "basement-flooding-cleanup": [
-    "Basement Flood Cleanup"
+    "Basement Flood Cleanup",
+    "Flooded Basement Cleanup"
   ],
   "emergency-water-removal": [
     "Carpet Water Extraction",
@@ -8,10 +9,16 @@
     "Water Extraction"
   ],
   "flood-damage-restoration": [
-    "Commercial Flood Cleanup"
+    "24/7 Flood Restoration",
+    "Commercial Flood Cleanup",
+    "Flood Damage Repair",
+    "Flood Water Removal"
   ],
   "large-loss-response": [
     "Large Loss Restoration"
+  ],
+  "mold-remediation": [
+    "Black Mold Removal"
   ],
   "odor-removal": [
     "Odor Control & Deodorization",
@@ -31,7 +38,9 @@
   "storm-damage-restoration": [
     "Emergency Board Up",
     "Emergency Tarping",
-    "Hurricane Damage Restoration"
+    "Hurricane Damage Restoration",
+    "Storm & Wind Damage Restoration",
+    "Wind Damage Repair"
   ],
   "water-cleanup": [
     "Black Water Cleanup",
@@ -42,8 +51,5 @@
     "Structural Drying",
     "Water Mitigation",
     "Wet Carpet Drying"
-  ],
-  "mold-remediation": [
-    "Black Mold Removal"
   ]
 }
