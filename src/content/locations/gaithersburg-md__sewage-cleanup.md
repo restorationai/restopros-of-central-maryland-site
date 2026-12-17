@@ -30,7 +30,7 @@ Heavy regional storms put real strain on combined systems and older laterals at 
 
 ## Our Sewage Cleanup and Sanitization Process in Gaithersburg
 
-We start by identifying the source and shutting off water flow where possible, then contain the affected area to stop cross-contamination into unaffected rooms. Standing sewage and saturated porous materials (carpet, pad, drywall below the flood line, sometimes subflooring) are removed, since Category 3 water doesn't get dried in place the way clean water sometimes can. After extraction, we apply EPA-registered antimicrobials to affected surfaces and structural framing, then set up drying equipment calibrated to the room's humidity and material type, following IICRC S500 guidelines for structural drying. A final inspection confirms moisture levels are back to normal before we consider the space ready to rebuild out.
+We start by identifying the source and shutting off water flow where possible, then contain the affected area to stop cross-contamination into unaffected rooms. Standing sewage and saturated porous materials (carpet, pad, drywall below the flood line, sometimes subflooring) are removed, since Category 3 water doesn't get dried in place the way clean water sometimes can. After extraction, we apply EPA-registered antimicrobials to affected surfaces and structural framing, then set up drying equipment calibrated to the room's humidity and material type, following IICRC S500 guidelines for structural drying. A final inspection confirms moisture levels are back to normal before we consider the space ready for rebuild.
 
 ## Reaching Gaithersburg from Rockville
 

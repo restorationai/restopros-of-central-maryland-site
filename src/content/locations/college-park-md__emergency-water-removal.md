@@ -32,7 +32,7 @@ We start by identifying the source and shutting it off if it's still active, the
 
 ## College Park Insurance Coordination
 
-Most College Park water claims we document fall into one of two categories: a sudden pipe failure that's clearly covered, or slow seepage through an aging foundation that an adjuster may want to inspect closely before approving. We photograph the source, the extent of standing water, and any affected materials before cleanup begins, which gives your carrier a clear record to work from. For off-campus rental properties, we're used to coordinating with both the tenant on-site and the property owner or management company, since repair approval often has to come from someone who isn't physically present.
+Most College Park water claims we document fall into one of two categories: a sudden pipe failure, which most policies cover (check your policy), or slow seepage through an aging foundation, which most standard policies do not cover (check your policy). We photograph the source, the extent of standing water, and any affected materials before cleanup begins, which gives your carrier a clear record to work from. For off-campus rental properties, we're used to coordinating with both the tenant on-site and the property owner or management company, since repair approval often has to come from someone who isn't physically present.
 
 ## Local note
 
