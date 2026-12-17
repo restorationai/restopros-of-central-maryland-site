@@ -69,7 +69,7 @@ export const brand = {
   imagesBase: "https://images.restoproscentralmd.com",
   googleMapsApiKey: "",
   // Analytics — set post-scaffold (scripts/analytics_set.py / create_ga4.py); no-op if empty
-  ga4MeasurementId: "",
+  ga4MeasurementId: "G-2F7570S5NM",
   clarityProjectId: "zmciw28atw",
   logoUrl: "/images/logo.png?v=20261214",
   licenseNumbers: [] as string[],
