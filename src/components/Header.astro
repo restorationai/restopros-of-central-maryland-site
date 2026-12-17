@@ -43,11 +43,11 @@ const showHeaderName = Boolean(headerName && descriptor);
   <div class={showHeaderName ? "container-wide flex items-center justify-between gap-2 sm:gap-6 lg:gap-4 xl:gap-6 h-20 max-sm:px-4" : "container-wide flex items-center justify-between gap-3 sm:gap-6 h-20"}>
     <a href="/" class="flex items-center gap-3 no-underline text-dark-900 group min-w-0 xl:flex-shrink-0">
       {brand.logoUrl && (
-        <img src={brand.logoUrl} alt={`${googleNameOr(brand.displayName)} logo`} class="h-14 md:h-16 max-h-full w-auto max-w-[55vw] sm:max-w-none object-contain object-left group-hover:scale-105 transition-transform" width="64" height="64" loading="eager" />
+        <img src={brand.logoUrl} alt={`${googleNameOr(brand.displayName)} logo`} class="h-14 md:h-[72px] lg:h-16 xl:h-[72px] max-h-full w-auto max-w-[calc(100vw_-_246px)] sm:max-w-none object-contain object-left group-hover:scale-105 transition-transform" data-logo-size="1215" width="64" height="64" loading="eager" />
       )}
     </a>
 
-    <nav class={showHeaderName ? "hidden lg:flex items-center gap-4 2xl:gap-6 text-[11px] font-black uppercase tracking-wider 2xl:tracking-widest h-full whitespace-nowrap flex-shrink-0" : "hidden lg:flex items-center gap-6 text-[11px] font-black uppercase tracking-widest h-full"}>
+    <nav data-nav-fit="1215" class={showHeaderName ? "hidden lg:flex items-center gap-3 2xl:gap-6 text-[11px] font-black uppercase tracking-wider 2xl:tracking-widest h-full whitespace-nowrap flex-shrink-0" : "hidden lg:flex items-center gap-3 xl:gap-6 text-[11px] font-black uppercase tracking-wider xl:tracking-widest h-full"}>
       <a href="/emergency/" class="text-dark-900 underline decoration-[3px] underline-offset-8 hover:text-primary-500 transition-colors py-8">Emergency</a>
       <a href="/services/" class="hover:text-primary-400 no-underline transition-colors py-8">Services</a>
       <a href="/service-areas/" class="hover:text-primary-400 no-underline transition-colors py-8">Areas</a>
