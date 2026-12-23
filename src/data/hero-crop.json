@@ -1,0 +1,23 @@
+{
+  "src": "/images/hero-bg.webp",
+  "phone": "/images/hero-bg-phone.webp",
+  "v": "20261221",
+  "hero_sha": "86f5439597548ab5be4a53c8c032ff0fd645c1609eebaa432cdeb49bda8ef174",
+  "subject": "RestoPros fleet of three box trucks with crew",
+  "box": [
+    0.062,
+    0.4,
+    0.938,
+    0.8
+  ],
+  "fits": true,
+  "whole": true,
+  "aspect": 1.35,
+  "rect": [
+    321,
+    0,
+    1358,
+    768
+  ],
+  "keep_top": 0.8
+}
