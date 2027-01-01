@@ -25,6 +25,7 @@ Water moves fast once it gets into a home. A supply line failure, a sump pump th
 - **Structural drying and dehumidification.** Industrial air movers and dehumidifiers are placed and monitored until moisture readings in the wood, drywall, and subfloor confirm the space is actually dry, not just dry to the touch.
 - **Storm and flood damage cleanup.** Heavy rain, ice dams, and basement flooding each behave differently, and the drying plan reflects that.
 - **Burst pipe and plumbing leak cleanup.** Whether it's a frozen pipe that split overnight or a slow leak behind a wall that finally gave way, the response starts with stopping the source and extracting what's already on the floor.
+- **[Mold remediation](/services/mold-remediation/).** Moisture that sat too long in walls, subfloors or a basement can turn into mold growth, and the affected material is contained and removed, not just sprayed.
 
 ## Why homeowners and property managers call us
 

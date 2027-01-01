@@ -1,5 +1,6 @@
 {
   "basement-flooding-cleanup": [
+    "Basement Dehumidification",
     "Basement Flood Cleanup",
     "Flooded Basement Cleanup"
   ],
@@ -21,7 +22,9 @@
     "Black Mold Removal"
   ],
   "odor-removal": [
+    "Cigarette Smoke Odor Removal",
     "Odor Control & Deodorization",
+    "Pet Odor Removal",
     "Smoke Odor Removal"
   ],
   "sewage-cleanup": [
@@ -37,16 +40,20 @@
   ],
   "storm-damage-restoration": [
     "Emergency Board Up",
+    "Emergency Roof Tarp",
+    "Emergency Roof Tarping",
     "Emergency Tarping",
     "Hurricane Damage Restoration",
     "Storm & Wind Damage Restoration",
-    "Wind Damage Repair"
+    "Wind Damage Repair",
+    "Window Board Up"
   ],
   "water-cleanup": [
     "Black Water Cleanup",
     "Burst Pipe Water Cleanup"
   ],
   "water-damage-restoration": [
+    "Dehumidification",
     "Moisture Monitoring",
     "Structural Drying",
     "Water Mitigation",
