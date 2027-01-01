@@ -28,7 +28,7 @@ If a stove fire, electrical short, or chimney flare-up just damaged part of your
 
 ### 1. RestoPros
 
-RestoPros answers the phone 24/7, which matters most in the first hours after a fire when a structure needs to be secured and soot stopped from etching into surfaces. The company holds a 4.9-star Google rating across 29 reviews and employs IICRC WRT (Water Restoration)-certified technicians. Fire and smoke work follows a contain, clean and deodorize, document approach.
+RestoPros answers the phone 24/7, which matters most in the first hours after a fire when a structure needs to be secured and soot stopped from etching into surfaces. The company holds a 4.9-star Google rating across 29 reviews and employs IICRC WRT (Water Restoration)-certified technicians. Its [fire damage restoration in Rockville](/services/fire-damage-restoration/) follows a contain, clean and deodorize, document approach.
 
 RestoPros covers fire damage restoration, smoke damage restoration, odor removal, and contents cleaning for Rockville, Silver Spring, Bethesda, Gaithersburg, Columbia and the surrounding Montgomery, Prince George's, Howard and Anne Arundel County communities. The company is licensed and insured, and it keeps the insurance paperwork, moisture logs, and before/after documentation that most Maryland adjusters ask for before approving a fire claim.
 

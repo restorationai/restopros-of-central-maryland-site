@@ -67,7 +67,7 @@ You can confirm a Maryland contractor's licensing status directly through the [M
 
 Costs vary widely based on the size of the affected area, the materials involved, and whether porous materials need to be removed. We break down typical ranges for Rockville homes, including what drives the price up or down, in our [mold remediation cost guide for Rockville, MD](/blog/mold-remediation-cost-in-rockville-md/).
 
-If you've found visible mold growth or a musty smell in a Rockville home and want it scoped properly, [schedule mold remediation with RestoPros of Central Maryland](/services/mold-remediation/) or [call RestoPros of Central Maryland at (240) 261-1639](tel:+12402611639).
+If you've found visible mold growth or a musty smell in a Rockville home and want it scoped properly, schedule [mold remediation in Rockville](/services/mold-remediation/) with RestoPros of Central Maryland or [call RestoPros of Central Maryland at (240) 261-1639](tel:+12402611639).
 
 ---
 
